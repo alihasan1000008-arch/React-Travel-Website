@@ -1,0 +1,79 @@
+
+.form-container{
+    margin: 4rem 6rem;
+    color: #2a2a2a;
+}
+
+.form-container form{
+    width: 40%;
+    max-width: 450px;
+    padding-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.form-container input{
+    height: 3.2rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: .4rem;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+}
+
+.form-container textarea{
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: .4rem;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-container input:focus,
+.form-container textarea:focus{
+    border-color: #01859a;
+}
+
+.form-container button{
+    width: fit-content;
+    padding: .8rem 2rem;
+    border: none;
+    border-radius: .4rem;
+    background: #01859a;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-container button:hover{
+    background: #016b7b;
+}
+
+.form-container input,
+.form-container textarea,
+.form-container button{
+    display: block;
+    width: 100%;
+}
+
+@media screen and (max-width: 850px){
+    .form-container{
+        margin: 3rem 1.2rem;
+    }
+
+    .form-container form{
+        width: 100%;
+        max-width: none;
+        padding: 2rem 1rem;
+    }
+
+    .form-container input{
+        height: 3rem;
+    }
+}
